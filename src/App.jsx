@@ -17,7 +17,6 @@ function App() {
         </div>
         <div>
           <h1>Get started</h1>
-          <h1>Get started</h1>
           <p><strong>Trương Hoàng Đăng Khoa – DH52300896 – D23_TH06</strong></p>
           <p>React deploy tự động bằng GitHub Actions – 27/11/2026</p>
           <p>
